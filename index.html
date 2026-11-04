@@ -500,7 +500,8 @@ const SITES = [
   ['lumi','Lumi by Sana','Café & brunch','','cafe','lumi-marrakech'],
   ['detour','Le Petit Détour','Canteen by day, bistro by night','','food','le-petit-detour'],
   ['kesari','Kesari','Indian, ordering app','','food','kesari-tanger'],
-  ['kuno','Kūno + Budō','Japanese furniture','','retail','https://kuno-plus-budo.higgsfield.app/']
+  ['kuno','Kūno + Budō','Japanese furniture','','retail','https://kuno-plus-budo.higgsfield.app/'],
+  ['halo','HALO','Sparkling botanical water','','retail','halo']
 ].map(([k,name,type,city,cat,slug]) => ({k,name,type,city,cat,url: slug.startsWith('http') ? slug : GH + slug + '/'}));
 const CATS = [['all','All'],['food','Restaurants'],['night','Bars & lounges'],['cafe','Cafés'],['beauty','Beauty'],['stay','Stay'],['retail','Concept']];
 const TAGS = { food:['Menu','Book'], night:['Book a table','Events'], cafe:['Menu','Order'], beauty:['Book now','Prices'], stay:['Rooms','Book'], retail:['Collection','Visit'] };
@@ -801,7 +802,7 @@ new IntersectionObserver((es, io) => es.forEach(e => { if (e.isIntersecting){ e.
 
 /* ======================= 7 · design in motion → spiral → collage → logo ======================= */
 const end = $('#contact'), emRig = $('#emRig'), helix = $('#helix'), wA = $('#wA'), wB = $('#wB'), emSub = $('#emSub'), collage = $('#collage'), emCta = $('#emCta'), foot = $('#foot'), emFinal = $('#emFinal');
-const HELIX = ['kohl','sirocco','nacre','kaze','solen','huitieme','kumo','jacaranda','alize','le41','firouz','nour','zvezda','bottega','ambar','nagi','lumi','detour','kesari','kuno'];
+const HELIX = ['kohl','sirocco','nacre','kaze','solen','huitieme','kumo','jacaranda','alize','le41','firouz','nour','zvezda','bottega','ambar','nagi','lumi','detour','kesari','kuno','halo'];
 const COIL_N = isNarrow() ? 14 : 30;
 const HSRC = k => MOB ? `assets/xs/${k}.webp` : SHOT(k);
 const COIL = Array.from({ length: COIL_N }, (_, i) => HELIX[i % HELIX.length]);
